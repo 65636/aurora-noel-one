@@ -1,0 +1,5 @@
+allowBuilds:
+  esbuild: true
+enableGlobalVirtualStore: false
+nodeLinker: hoisted
+storeDir: .pnpm-store
